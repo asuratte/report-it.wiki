@@ -8,7 +8,7 @@ ReportIt Municipal Complaint Tracker is a complaint reporting and management web
 ReportIt also features a unique portal for city officials to manage public complaints. Officials can update the status of complaints to keep residents informed and access non-public features such as documentation and severity level assignment. An administrator account will be able to manage accounts for both residents and city officials, as well as personalize the site theme to match the city’s branding.
 
 ## Advertisement
-TBD
+[Elevator Pitch](https://github.com/asuratte/report-it/blob/main/ReportIt_ElevatorPitch.pdf)
 
 ## Iteration 1 Goal & User Stories
 
