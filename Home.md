@@ -14,7 +14,7 @@ TBD
 
 | ID | User Story |
 | --- | --- |
-| 1 | As an admin, I want to create/edit/deactivate accounts for city officials so that they can be granted access the city official portal. |
+| 1 | As an admin, I want to create/edit/deactivate accounts for city officials and admins so that they can be granted access the city official portal. |
 | 2 | As an admin, I want to personalize the site theme with the city's colors, logo, and copyright statement so that the site is in line with the city's branding. |
 | 3 | As a city official, I want to mark the status of submitted complaints (in progress, resolved, etc.) so that other users know whether complaints are being addressed. |
 | 4 | As a city official, I want to view a summary of all submitted complaints by status (new, in progress, resolved) so that I can manage current issues. |
@@ -27,4 +27,4 @@ TBD
 | 11 | As a resident, I want to view information about my complaints (date, description, optional location) and their status in the resident portal. |
 | 12 | As a resident, I want to view a list of all complaints, dates submitted, descriptions, and statuses so I can keep informed of issues in my community. |
 | 13 | As a resident, I want to view details about an individual complaint so I can get more information about it and track its progress. |
-| 14 | As an admin, I want to create/edit/deactivate accounts for residents and other admins so that I can effectively moderate the site and enforce content policies. |
+| 14 | As an admin, I want to create/edit/deactivate accounts for residents so that I can effectively moderate the site and enforce content policies. |
