@@ -12,6 +12,8 @@ ReportIt also features a unique portal for city officials to manage public compl
 
 ## Iteration 1 Goal & User Stories
 
+Our goal for iteration 1 is to implement user stories 1-14. At the end of the iteration, the app's functionality will include user account creation/editing/deactivation, user authentication, complaint submission, complaint viewing, marking of complaint status/severity, and light customization of the site theme. 
+
 | ID | User Story |
 | --- | --- |
 | 1 | As an admin, I want to create/edit/deactivate accounts for city officials and admins so that they can be granted access the city official portal. |
