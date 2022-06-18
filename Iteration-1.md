@@ -2,6 +2,126 @@
 
 ## Test Report
 
+### Unit Testing
+
+We used Rails’ built-in unit testing framework to automate model and controller tests. We set up test fixtures for reports and users to provide example data for our test cases. Our model tests ensure that all custom methods and Active Record validations work as expected. Our controller tests ensure that users are routed properly depending on their login status and role, users have appropriate CRUD permissions based on their role, and CRUD operations on users and reports work as expected and allowed.
+
+#### Model
+
+| Model | Test Case | Description | Pass/Fail |
+| --- | --- | --- | --- |
+| User | Should return true for user one active_for_authentication? | Confirms that the active_for_authentication? overridden superclass method returns true for an active user | Pass |
+| User | Should return false for user four active_for_authentication? | Confirms that the active_for_authentication? overridden superclass method returns false for an inactive user | Pass |
+| User | Should return true for user one is_resident? | Confirms that the is_resident? method returns true for a user with role set to resident  | Pass |
+| User | Should return false for user one is_admin? | Confirms that the is_admin? method returns false for a user with role set to resident  | Pass |
+| User | Should return false for user one is_official? | Confirms that the is_official? method returns false for a user with role set to resident  | Pass |
+| User | Should return true for user two is_official? | Confirms that the is_official? method returns true for a user with role set to official | Pass |
+| User | Should return false for user two is_admin? | Confirms that the is_admin? method returns false for a user with role set to official  | Pass |
+| User | Should return false for user two is_resident? | Confirms that the is_resident? method returns false for a user with role set to official  | Pass |
+| User | Should return true for user three is_admin? | Confirms that the is_admin? method returns true for a user with role set to admin  | Pass |
+| User | Should return false for user three is_official? | Confirms that the is_official? method returns false for a user with role set to admin | Pass |
+| User | Should return false for user three is_resident? | Confirms that the is_resident? method returns false for a user with role set to admin  | Pass |
+| User | Should return false for user four is_active? | Confirms that the is_active? method returns false for an inactive user | Pass |
+| User | Should return true for user three is_active? | Confirms that the is_active? method returns true for an active user | Pass |
+| User | User attributes cannot be empty | Confirms that a new user cannot be created without required attributes present | Pass |
+| User | User should not be created if zip, phone, and username do not pass validation | Confirms that a new user cannot be created if fields with special validation requirements (aside from presence) are invalid | Pass |
+| User | User should be created if zip, phone, and username pass validation and all required fields are present | Confirms that a new user is created if all required fields are present and valid | Pass |
+| User | User should not be created if email or username are already registered to another user | Confirms that a new user is not created if the username or email matches an existing account | Pass |
+| Report | Report attributes cannot be empty | Confirms that a new report cannot be created without required attributes present | Pass |
+| Report | Report should not be created if attributes are over maximum characters allowed | Confirms that a new report cannot be created if fields with maximum length validation requirements are invalid | Pass |
+| Report | Report should not be created if zip has invalid format | Confirms that a new report cannot be created if zip code field validation requirements are not met | Pass |
+| Report | Report should be created if fields pass validation and required fields present | Confirms that a new report is created if all required fields are present and valid | Pass |
+
+#### Controller
+
+| Controller | Test Case | Description | Pass/Fail |
+| --- | --- | --- | --- |
+| Users | Should get index if admin | Confirms that an admin user can get the users index page showing all users | Pass |
+| Users | Should not get index if resident or official | Confirms that a resident or official user cannot get the users index page showing all users | Pass |
+| Users | Should get new if admin | Confirms that an admin user can get the new page for creating a new user | Pass |
+| Users | Should not get new if resident or official | Confirms that a resident or official user cannot get the new page for creating a new user | Pass |
+| Users | Should create user | Confirms that the user count goes up by 1 after creating a new user, and that the current user is redirected to the newly created user’s show page | Pass |
+| Users | Should show user if admin user | Confirms that an admin user can get another user’s show page  | Pass |
+| Users | Should not show user if official or resident user | Confirms that a resident or official user cannot get another user’s show page  | Pass |
+| Users | Should get edit if admin user | Confirms that an admin user can get another user’s edit page | Pass |
+| Users | Should not get edit if official or resident user | Confirms that a resident or official user cannot get another user’s edit page | Pass |
+| Users | Should update user | Confirms that a user is updated and the current user is redirected to the updated user’s show page | Pass |
+| Resident | Should get index | Confirms that a resident user can get the resident dashboard page | Pass |
+| Official | Official should go to official dashboard on login | Confirms that an official user can get the official dashboard page | Pass |
+| Official | Admin should go to official dashboard on login | Confirms that an admin user can get the official dashboard page | Pass |
+| Reports | Should get index | Confirms that the reports index is accessible | Pass |
+| Reports | Should get new with specified categories if signed in | Confirms that a resident user can get the new reports page if a category and subcategory are specified | Pass |
+| Reports | Should not get new without categories if signed in | Confirms that a resident user cannot get the new reports page if a category and subcategory are not specified | Pass |
+| Reports | Should not get new if signed out | Confirms that a user cannot get the new reports page if not signed in | Pass |
+| Reports | Should create report | Confirms that the report count increases after a new report is created and the user is redirected to the resident dashboard | Pass |
+| Reports | Should show report | Confirms that an individual report’s show page is accessible | Pass |
+| Reports | Should get edit if signed in as resident who created report | Confirms that a resident can get the edit page for a report they created | Pass |
+| Reports | Should not get edit if report status not new | Confirms that a resident cannot get the edit page for a report they created which has a status other than “new” | Pass |
+| Reports | Should get edit if signed in as official or admin | Confirms that an admin or official user can get the edit page for a report | Pass |
+| Reports | Should not get edit if signed in as resident who did not create report | Confirms that a resident cannot get the edit page for a report they did not create | Pass |
+| Reports | Should not get edit if not signed in | Confirms that a user who is not signed in cannot get the edit page for a report | Pass |
+| Reports | Should update report | Confirms that a report is updated and the user is redirected to the report show page | Pass |
+| Reports | Should destroy report | Confirms that the reports count decreases by 1 when a report is destroyed and the user is redirected to the reports index page | Pass |
+| Home | Should get index | Confirms that the home index page is accessible | Pass |
+| Themes | Should get index if admin | Confirms that an admin user can get the themes index page  | Pass |
+| Themes | Should not get index if resident or official | Confirms that a resident or official user cannot get the themes index page  | Pass |
+| Themes | Should allow view of new if admin (new is current theme) | Confirms that admin user can view current theme | Pass |
+| Themes | Should not allow view of new if resident or official | Confirms that resident or official user cannot view current theme | Pass |
+| Themes | Should not create theme | Confirms that a new theme cannot be created by an admin user | Pass |
+| Themes | Should show theme if admin | Confirms that an admin user can get the show page of the theme | Pass |
+| Themes | Should not show theme if resident or official | Confirms that a resident or official user cannot get the show page of the theme | Pass |
+| Themes | Should get edit if admin | Confirms that an admin user can get the theme edit page | Pass |
+| Themes | Should not get edit if resident or official | Confirms that a resident or official user cannot get the theme edit page | Pass |
+| Themes | Should update theme | Confirms that an admin user can update the theme | Pass |
+| Themes | Should not allow anyone to destroy | Confirms that no users can destroy a theme | Pass |
+
+### Manual Testing
+
+We also manually tested the application during the development process, as issues were completed, and after deployment. We generated sample data and created a Rake task to populate the application with users of varying roles as well as different categories of reports submitted by different users. This allowed us to experience the application as a real-world user would, and note any issues with the GUI. Guided by our user stories for iteration 1 we tested each feature, logging in as the correct user role and performing tasks as necessary. 
+
+#### Test Account Credentials
+
+| Role | Username | Password |
+| --- | --- | --- |
+| Resident | resident@email.com | password |
+| Official | official@email.com | password |
+| Admin | admin@email.com | password |
+
+#### Functionality
+
+| Feature | Test Process | User Story # | Pass/Fail |
+| --- | --- | --- | --- |
+| Sign up for a new resident account as an unauthenticated visitor | From homepage, click Sign Up link in nav bar. Fill out some but not all required fields and click Sign Up. Note error messages. Fill out remaining required fields, but with an incorrectly formatted zip code or phone number, then click Sign Up. Note error messages. Correct any validation errors and click Sign Up. Note redirect to resident dashboard and success message. | 7 | Pass |
+| Change password for account as a resident | While logged in as a resident, click on My Account > Edit My Account in nav bar. Enter a new password under 6 characters and click Update. Note error message. Enter a new password over 6 characters and click Update. Note redirect to homepage and success message. | 8 | Pass |
+| Create a new account for a resident as an admin | Log in as admin. In the nav bar, click on Admin > Add User. Fill out some but not all required fields, select role Resident, and click Add User. Note error messages. Fill out remaining required fields, but with an incorrectly formatted zip code or phone number, then click Add User. Note error messages. Correct any validation errors and click Add User. Note redirect to user show page and success message. | 14 | Pass |
+| Create a new account for an official as an admin | Log in as admin. In the nav bar, click on Admin > Add User. Fill out required fields and select role Official. Click Add User. Note redirect to user show page and success message. | 1 | Pass |
+| Create a new account for an admin as an admin | Log in as admin. In the nav bar, click on Admin > Add User. Fill out required fields and select role Admin. Click Add User. Note redirect to user show page and success message. | 1 | Pass |
+| Update an existing resident account as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click Edit User for the resident user you want to edit. Make updates and click Update User. Note redirect to user show page and success message. | 14 | Pass |
+| Update an existing official account as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click Edit User for the official user you want to edit. Make updates and click Update User. Note redirect to user show page and success message. | 1 | Pass |
+| Update an existing admin account as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click Edit User for the admin user you want to edit. Make updates and click Update User. Note redirect to user show page and success message. | 1 | Pass |
+| Deactivate an existing resident account as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click Edit User for the resident user you want to deactivate. Un-check the box for Active and click Update User. Log out and attempt to log in as that user, noting the “Your account has been deactivated.” message.  | 14 | Pass |
+| Deactivate an existing official account as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click Edit User for the official user you want to deactivate. Un-check the box for Active and click Update User. Log out and attempt to log in as that user, noting the “Your account has been deactivated.” message.  | 1 | Pass |
+| Deactivate an existing admin account as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click Edit User for the admin user you want to deactivate. Un-check the box for Active and click Update User. Log out and attempt to log in as that user, noting the “Your account has been deactivated.” message.  | 1 | Pass |
+| View account details for a resident as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click View User next to the resident user you wish to view account details for. | 14 | Pass |
+| View account details for an official as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click View User next to the official user you wish to view account details for. | 1 | Pass |
+| View account details for an admin as an admin | Log in as admin. In the nav bar, click on Admin > Manage Users. Click View User next to the admin user you wish to view account details for. | 1 | Pass |
+| Sign in to an existing resident account | In the nav bar, click Log In. Enter the email and password of the resident account you wish to log into and click “Log in”. Note the “Signed in successfully.” message.  | 9 | Pass |
+| Sign in to an existing official account | In the nav bar, click Log In. Enter the email and password of the official account you wish to log into and click “Log in”. Note the “Signed in successfully.” message.  |  | Pass |
+| Sign in to an existing admin account | In the nav bar, click Log In. Enter the email and password of the admin account you wish to log into and click “Log in”. Note the “Signed in successfully.” message.  |  | Pass |
+| Edit own account as an admin | Log in as admin. In the nav bar, click My Account > Edit My Account. Enter your current password in the Current Password field. Make updates and click Update. Note the “Your account has been updated successfully.” message. |  | Pass |
+| Edit own account as an official | Log in as official. In the nav bar, click My Account > Edit My Account. Enter your current password in the Current Password field. Make updates and click Update. Note the “Your account has been updated successfully.” message. |  | Pass |
+| Edit own account as a resident | Log in as resident. In the nav bar, click My Account > Edit My Account. Enter your current password in the Current Password field. Make updates and click Update. Note the “Your account has been updated successfully.” message. |  | Pass |
+| Personalize the site theme colors as an admin | Log in as admin. In the nav bar, click on Admin > Manage Themes. Click on Edit and select a new theme from the select list. Click Update Theme and note that the site theme has instantly updated. Log out and log in as a different user to see that the theme change persists.  | 2 | Pass |
+| Mark status of a submitted complaint as an official | Log in as official. From the Officials Dashboard, find a report that you wish to mark the status of and click on its name. Click Edit. Choose a status from the select list and click Submit Report. Note the “Report was successfully updated.” message. | 3 | Pass |
+| View status of all submitted complaints as an official | Log in as official. From the Officials Dashboard, view the status column of the reports table to determine an individual report’s status. | 4 | Pass |
+| View details of a submitted complaint as an official | Log in as official. From the Officials Dashboard, find a report that you wish to view the details of and click on its name.  | 5 | Pass |
+| Mark severity of a submitted complaint as an official | Log in as official. From the Officials Dashboard, find a report that you wish to mark the severity of and click on its name. Click Edit. Choose a severity from the select list and click Submit Report. Note the “Report was successfully updated.” message. | 6 | Pass |
+| Submit new complaint as a resident | Log in as resident. From Resident Dashboard, click on a report category under Create New Report and select a subcategory. Enter some but not all required details, submit the form, and note the error message. Add all required fields but with an invalid zip code, submit the form, and note error message. Correct all errors and submit. Note the “Report was successfully created.” message, and note that the newly created report appears under My Reports. | 10 | Pass |
+| View information about complaints I submitted as a resident | Log in as resident. From Resident Dashboard, click on a report name under My Reports to view information about it.  | 11 | Pass |
+| View a list of all complaints as a resident | Log in as resident. In the nav bar, click on Reports to view a list of all reports. | 12 | Pass |
+| View details of an individual complaint as a resident | Log in as resident. In the nav bar, click on Reports. Click on a report name to view its details. | 13 | Pass |
+
+
 ## Project URL
 
 ## Iteration 2 Goal & User Stories
