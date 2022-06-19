@@ -158,4 +158,4 @@ We also manually tested the application during the development process, as issue
 | 24 | As a resident, I want to search for complaints by location so I can see issues in a specific area.|
 | 25 | As a resident, I want to search for complaints by category so I can see the types of issues I'm interested in.|
 | 26 | As a resident, I want to search for complaints by incident number so I can view a specific complaint.|
-| 27 | As a resident, I want to choose to hide my identifying information from other residents when submitting a complaint so that I can remain anonymous while still identifiable by city officials.|
+| 27 | As a resident, I want to choose to hide my identifying information from city officials when submitting a complaint so that I can remain anonymous.|
