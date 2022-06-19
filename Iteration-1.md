@@ -139,6 +139,7 @@ We also manually tested the application during the development process, as issue
 | View details of an individual complaint as a resident | Log in as resident. In the nav bar, click on Reports. Click on a report name to view its details. | 13 | Pass |
 
 
-## Product URL
+## Production URL
+[http://www.reportit.tech/](http://www.reportit.tech/)
 
 ## Iteration 2 Goal & User Stories
