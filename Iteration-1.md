@@ -146,7 +146,6 @@ We also manually tested the application during the development process, as issue
 
 | ID | User Story |
 | --- | --- |
-| 15 | As an admin, I want to deactivate accounts of users that repeatedly violate content or behavior policies so the site can remain free of spam and abuse (keep as record).|
 | 16 | As an admin, I want to deactivate complaints that violate content or behavior policies so the site can remain free of spam and abuse (keep as record or log of offenders).|
 | 17 | As an admin, I want to deactivate complaints that fall outside of municipal area so that only relevant complaints are assessed/tracked.|
 | 18 | As a city official, I want to reply to a complaint so that other officials have additional information about a submitted issue.|
