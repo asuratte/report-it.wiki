@@ -159,3 +159,5 @@ We also manually tested the application during the development process, as issue
 | 25 | As a resident, I want to search for complaints by category so I can see the types of issues I'm interested in.|
 | 26 | As a resident, I want to search for complaints by incident number so I can view a specific complaint.|
 | 27 | As a resident, I want to choose to hide my identifying information from city officials when submitting a complaint so that I can remain anonymous.|
+| 28 | As an admin, I want to change the site logo to be in line with the city's branding and let users know which city they are reporting issues for.|
+| 29 | As an admin, I want to change the site copyright statement and homepage headline so the site is personalized to reflect the city it is being used for.|
