@@ -148,18 +148,18 @@ Our goal for iteration 2 is to implement user stories 15-29. At the end of the i
 
 | ID | User Story |
 | --- | --- |
-| 15 | As an admin, I want to deactivate complaints that violate content or behavior policies so the site can remain free of spam and abuse (keep as record or log of offenders).|
-| 16 | As an admin, I want to deactivate complaints that fall outside of municipal area so that only relevant complaints are assessed/tracked.|
-| 17 | As a city official, I want to reply to a complaint so that other officials have additional information about a submitted issue.|
-| 18 | As a city official, I want to flag complaints for removal by admin that are outside the municipal area or violate policy.|
-| 19 | As a city official, I want to search for complaints by location so I can see issues in a specific area.|
-| 20 | As a city official, I want to search for complaints by category so I can see the types of issues I'm looking for.|
-| 21 | As a city official, I want to search for complaints by incident number so I can view a specific complaint.|
-| 22 | As a resident, I want to upload a photo with a new complaint to give city officials a better understanding of the issue and its location.|
-| 23 | As a resident, I want to delete/deactivate a complaint that I have submitted so that the city no longer addresses it.|
-| 24 | As a resident, I want to search for complaints by location so I can see issues in a specific area.|
-| 25 | As a resident, I want to search for complaints by category so I can see the types of issues I'm interested in.|
-| 26 | As a resident, I want to search for complaints by incident number so I can view a specific complaint.|
-| 27 | As a resident, I want to choose to hide my identifying information from city officials when submitting a complaint so that I can remain anonymous.|
+| 15 | As an admin, I want to deactivate reports that violate content or behavior policies so the site can remain free of spam and abuse (keep as record or log of offenders).|
+| 16 | As an admin, I want to deactivate reports that fall outside of municipal area so that only relevant complaints are assessed/tracked.|
+| 17 | As a city official, I want to reply to a reports so that other officials have additional information about a submitted issue.|
+| 18 | As a city official, I want to flag reports for removal by admin that are outside the municipal area or violate policy.|
+| 19 | As a city official, I want to search for reports by location so I can see issues in a specific area.|
+| 20 | As a city official, I want to search for reports by category so I can see the types of issues I'm looking for.|
+| 21 | As a city official, I want to search for reports by incident number so I can view a specific report.|
+| 22 | As a resident, I want to upload a photo with a new report to give city officials a better understanding of the issue and its location.|
+| 23 | As a resident, I want to delete/deactivate a report that I have submitted so that the city no longer addresses it.|
+| 24 | As a resident, I want to search for reports by location so I can see issues in a specific area.|
+| 25 | As a resident, I want to search for reports by category so I can see the types of issues I'm interested in.|
+| 26 | As a resident, I want to search for reports by incident number so I can view a specific report.|
+| 27 | As a resident, I want to choose to hide my identifying information from city officials when submitting a report so that I can remain anonymous.|
 | 28 | As an admin, I want to change the site logo to be in line with the city's branding and let users know which city they are reporting issues for.|
 | 29 | As an admin, I want to change the site copyright statement and homepage headline so the site is personalized to reflect the city it is being used for.|
