@@ -91,6 +91,13 @@ We used Rails’ built-in unit testing framework to automate model and controlle
 | Themes | Should not get edit if resident or official | Confirms that a resident or official user cannot get the theme edit page | Pass |
 | Themes | Should update theme | Confirms that an admin user can update the theme | Pass |
 | Themes | Should not allow anyone to destroy | Confirms that no users can destroy a theme | Pass |
+| Contents | Should get index if admin | Confirms that admin users have access to the contents index page | Pass |
+| Contents | Should not get index if resident or official | Confirms that resident and official users do not have access to the contents index page | Pass |
+| Contents | Should show content if admin | Confirms that admin users have access to the Content show page | Pass |
+| Contents | Should not show content if resident or official | Confirms that resident and official users do not have access to the Content show page | Pass |
+| Contents | Should get edit | Confirms that admin users can access the edit page for Content | Pass |
+| Contents | Should not get edit if resident or official | Confirms that resident and official users do not have access to the edit page for Content | Pass |
+| Contents | Should update content | Confirms that content can be updated by an admin user | Pass |
 
 ### Manual Testing
 
