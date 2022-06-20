@@ -147,6 +147,25 @@ We also manually tested the application during the development process, as issue
 | View a list of all complaints as a resident | Log in as resident. In the nav bar, click on Reports to view a list of all reports. | 12 | Pass |
 | View details of an individual complaint as a resident | Log in as resident. In the nav bar, click on Reports. Click on a report name to view its details. | 13 | Pass |
 
+## Responsiveness and Browser/Device Support
+
+| Page Type | Device | Pass/Fail |
+| --- | --- | --- |
+| Home | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
+| Reports Table | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
+| Form | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
 
 ## Production URL
 [http://www.reportit.tech/](http://www.reportit.tech/)
