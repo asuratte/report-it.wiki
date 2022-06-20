@@ -31,5 +31,8 @@ Our goal for iteration 1 is to implement user stories 1-14. At the end of the it
 | 13 | As a resident, I want to view details about an individual complaint so I can get more information about it and track its progress. |
 | 14 | As an admin, I want to create/edit/deactivate accounts for residents so that I can effectively moderate the site and enforce content policies. |
 
+## Iteration 1 Deliverables
+[[View Iteration 1 Deliverables|Iteration 1]]
+
 ## Product Backlog
 [[View Product Backlog|Product Backlog]]
