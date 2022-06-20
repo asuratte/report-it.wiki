@@ -152,7 +152,7 @@ We also manually tested the application during the development process, as issue
 
 ## Iteration 2 Goal & User Stories
 
-Our goal for iteration 2 is to implement user stories 15-29. At the end of the iteration, the app's base functionality will be extended to include new features for admins, officials, and residents. Admins will be able to deactivate reports, change the site logo, and change the site copyright statement and homepage heading. Officials will be able to add information to reports for official use, flag reports for removal, and search for specific reports. Residents will be able to upload a photo to their report, deactivate a report they've submitted, search for reports, and choose to show or hide their identifying information to city officials. 
+Our goal for iteration 2 is to implement user stories 15-29. At the end of the iteration, the app's base functionality will be extended to include new features for admins, officials, and residents. Admins will be able to deactivate reports, as well as add, edit, and deactivate report categories and subcategories. Officials will be able to add information to reports for official use, flag reports for removal, and search for specific reports. Residents will be able to upload a photo to their report, deactivate a report they've submitted, search for reports, and choose to show or hide their identifying information to city officials. 
 
 | ID | User Story |
 | --- | --- |
