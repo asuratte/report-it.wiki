@@ -178,7 +178,7 @@ Our goal for iteration 2 is to implement user stories 15-29. At the end of the i
 | --- | --- |
 | 15 | As an admin, I want to deactivate reports that violate content or behavior policies so the site can remain free of spam and abuse (keep as record or log of offenders).|
 | 16 | As an admin, I want to deactivate reports that fall outside of municipal area so that only relevant complaints are assessed/tracked.|
-| 17 | As a city official, I want to reply to a reports so that other officials have additional information about a submitted issue.|
+| 17 | As a city official, I want to reply to a report so that other officials have additional information about a submitted issue.|
 | 18 | As a city official, I want to flag reports for removal by admin that are outside the municipal area or violate policy.|
 | 19 | As a city official, I want to search for reports by location so I can see issues in a specific area.|
 | 20 | As a city official, I want to search for reports by category so I can see the types of issues I'm looking for.|
