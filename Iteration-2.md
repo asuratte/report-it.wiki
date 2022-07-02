@@ -183,3 +183,46 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Flagged Reports | Should return record on zip search | Confirms that search by zip returns matching report(s) | Pass | New |
 | Flagged Reports | Should return record on description search | Confirms that search by description returns matching report(s) | Pass | New |
 | Flagged Reports | Should return no records on search where none exist | Confirms that search with no matches returns no reports | Pass | New |
+
+# Manual Testing
+
+We also continued to manually test the application during the development process, as issues were completed, and after deployment. We generated sample data and created a Rake task to populate the application with users of varying roles as well as different categories of reports submitted by different users, comments by admins and officials, and categories and subcategories. This allowed us to experience the application as a real-world user would, and note any issues with the GUI. Guided by our user stories for iteration 2 we tested each feature, logging in as the correct user role and performing tasks as necessary.
+
+### Test Account Credentials
+
+| Role | Username | Password |
+| --- | --- | --- |
+| Resident | resident@email.com | password |
+| Official | official@email.com | password |
+| Admin | admin@email.com | password |
+
+## Functionality
+
+| Feature | Test Process | User Story # | Pass/Fail |
+| --- | --- | --- | --- |
+| Deactivate report for spam/abuse as admin | Log in as admin. Navigate to the report that should be deactivated. Note the incident ID for later. From the report show page, click the Edit button. Change the Active Status to Spam or Abuse and click the Update Report button. Note the “Report was successfully updated.” message. Go to the Officials Dashboard and search for the incident ID. Note that no reports are found. Navigate to Admin > View Deactivated Reports and search by incident ID. Note that the report is now in the deactivated list. | 15 | Pass |
+| Deactivate report that is outside area for admin | Log in as admin. Navigate to the report that should be deactivated. Note the incident ID for later. From the report show page, click the Edit button. Change the Active Status to Outside Area and click the Update Report button. Note the “Report was successfully updated.” message. Go to the Officials Dashboard and search for the incident ID. Note that no reports are found. Navigate to Admin > View Deactivated Reports and search by incident ID. Note that the report is now in the deactivated list. | 16 | Pass |
+| Comment on report as official | Log in as official. Navigate to the report you’d like to comment on. Enter a comment in the “comment” field and click Submit Comment button. Note the message “Your comment was logged” and note that the comment appears below the comment form on the page.  | 17 | Pass |
+| Comment on report as admin | Log in as admin. Navigate to the report you’d like to comment on. Enter a comment in the “comment” field and click Submit Comment button. Note the message “Your comment was logged” and note that the comment appears below the comment form on the page.  |  | Pass |
+| View report comment(s) as admin | Log in as admin. Navigate to a report that has a comment associated with it. Note that comment(s) show under the comment form on the page. |  | Pass |
+| View report comment(s) as official | Log in as official. Navigate to a report that has a comment associated with it. Note that comment(s) show under the comment form on the page. |  | Pass |
+| Flag report for removal as official | Log in as official. Navigate to the report you wish to flag and click the Edit button. Change Status to Flagged and click Update Report button. Note that the report still shows in report lists as it has not been processed by admin yet.  | 18 | Pass |
+| View and manage flagged reports as admin | Log in as admin. Navigate to Admin > View Flagged Reports. Select the report you’d like to deactivate and click Edit. Change the active status to the appropriate value and click Update Report. Note that the report is no longer in flagged reports list, and has moved to the deactivated reports list.  |  | Pass |
+| View and manage deactivated reports as admin | Log in as admin. Navigate to Admin > View Deactivated Reports. View/edit reports as needed. |  | Pass |
+| Search reports by location as official | Log in as official. Change the search drop down to Address and type in “1586 Steensland Center”. Note that one result shows. Change the search type to City and type in “Atlanta”. Note that several pages of results show. Change the search type to State and type in “GA”. Note that several pages of results show. Change the search type to Zip and type in “30610”. Note that several results show. | 19 | Pass |
+| Search reports by category as official | Log in as official. Change the search drop down to Category and type in “Transportation and Streets”. Note that several pages of results show.  | 20 | Pass |
+| Search reports by incident number as official | Log in as official. Change the search drop down to Incident No. and type in 21. Note that one result (with incident #21) shows.  | 21 | Pass |
+| Search all reports as official | Log in as official. Click the Search button on the search form. Note that several pages of results show. |  | Pass |
+| Upload a photo to report as resident | Log in as resident. Create a new report of any category/subcategory type. Add required report information and click Browse… to upload an image. Click Submit Report button and note that the report has been created with image attached. | 22 | Pass |
+| Delete a report that I have submitted as resident | Log in as resident. Under My Reports, click the name of the report you wish to delete. Click on the Delete button. Note the message “Report was successfully destroyed.” Go back to your dashboard and note that the report no longer shows. | 23 | Pass |
+| Search for report by location as resident | Log in as resident and navigate to the Reports page. Change the search drop down to Address and type in “1586 Steensland Center”. Note that one result shows. Change the search type to City and type in “Atlanta”. Note that several pages of results show. Change the search type to State and type in “GA”. Note that several pages of results show. Change the search type to Zip and type in “30610”. Note that several results show. | 24 | Pass |
+| Search for report by category as resident | Log in as resident and navigate to the Reports page. Change the search drop down to Category and type in “Transportation and Streets”. Note that several pages of results show.  | 25 | Pass |
+| Search for report by incident number as resident | Log in as resident and navigate to the Reports page. Change the search drop down to Incident No. and type in 21. Note that one result (with incident #21) shows.  | 26 | Pass |
+| Hide my identifying information so I can post anonymously as resident | Log in as resident. Create a new report of any category/subcategory type. Fill out required report details and toggle the “Hide my identifying information” option. Submit report. Note that the report does not show under your “My Reports” section in the resident dashboard since it is not associated with your user account. | 27 | Pass |
+| Add new report category as admin | Log in as admin. Navigate to Admin > Manage Categories. Click Add New Category. Add a name, check the box next to Active, and click Create Category. Note the “Category was successfully created.” message. | 28 | Pass |
+| Edit existing report category as admin | Log in as admin. Navigate to Admin > Manage Categories. Click Edit next to the category you added in the previous test. Change the name and click Update Category. Note the “Category was successfully updated.” message. | 28 | Pass |
+| Deactivate existing report category as admin | Log in as admin. Navigate to Admin > Manage Categories. Click Edit next to the category you added in the previous test. Uncheck the Active box and click Update Category. Note the “Category was successfully updated.” message. | 28 | Pass |
+| Add new report subcategory as admin | Log in as admin. Navigate to Admin > Manage Subcategories. Click Add New Subcategory. Add a name, select a parent category, optionally add a description, check the box next to Active, and click Create Subcategory. Note the “Subcategory was successfully updated.” message. | 29 | Pass |
+| Edit existing report subcategory as admin | Log in as admin. Navigate to Admin > Manage Subcategories. Click Edit next to the subcategory you added in the previous test. Change the name and click Update Subcategory. Note the “Subcategory was successfully updated.” message. | 29 | Pass |
+| Deactivate existing report subcategory as admin | Log in as admin. Navigate to Admin > Manage Subcategories. Click Edit next to the subcategory you added in the previous test. Uncheck the Active box and click Update Subcategory. Note the “Subcategory was successfully updated.” message. | 29 | Pass |
+| View subcategory descriptions as resident | Log in as resident. Click on a category. Hover over the tooltip icon on any subcategory that has one. See the long description for that category. | 30 | Pass |
