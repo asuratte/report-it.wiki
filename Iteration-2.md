@@ -226,3 +226,33 @@ We also continued to manually test the application during the development proces
 | Edit existing report subcategory as admin | Log in as admin. Navigate to Admin > Manage Subcategories. Click Edit next to the subcategory you added in the previous test. Change the name and click Update Subcategory. Note the “Subcategory was successfully updated.” message. | 29 | Pass |
 | Deactivate existing report subcategory as admin | Log in as admin. Navigate to Admin > Manage Subcategories. Click Edit next to the subcategory you added in the previous test. Uncheck the Active box and click Update Subcategory. Note the “Subcategory was successfully updated.” message. | 29 | Pass |
 | View subcategory descriptions as resident | Log in as resident. Click on a category. Hover over the tooltip icon on any subcategory that has one. See the long description for that category. | 30 | Pass |
+
+#### Responsiveness and Browser/Device Support
+
+| Page Type | Device | Pass/Fail |
+| --- | --- | --- |
+| Home | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
+| Reports Table | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
+| Form | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
+| Search Results | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
+| Single Report with Photo | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
