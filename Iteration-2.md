@@ -1,10 +1,10 @@
-# ReportIt Iteration 2 Test Report
+## ReportIt Iteration 2 Test Report
 
-# Unit Testing
+### Unit Testing
 
 We continued using Rails’ built-in unit testing framework to automate model and controller tests. We added and updated test fixtures to provide example data for our test cases. Our model tests ensure that all custom methods and Active Record validations work as expected. Our controller tests ensure that users are routed properly depending on their login status and role, users have appropriate CRUD permissions based on their role, and CRUD operations on users, reports, content, themes, categories, subcategories, and comments work as expected and allowed.
 
-## Model
+#### Model
 
 | Model | Test Case | Description | Pass/Fail | New/Updated for Iteration 2? |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Subcategory | Should not create subcategory if description is invalid length | Confirms that a subcategory is not created if the description is not the right length | Pass | New |
 | Subcategory | Should not create subcategory if name is empty | Confirms that a subcategory is not created if the name is not present | Pass | New |
 
-## Controller
+#### Controller
 
 | Controller | Test Case | Description | Pass/Fail | New/Updated for Iteration 2? |
 | --- | --- | --- | --- | --- |
@@ -184,11 +184,11 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Flagged Reports | Should return record on description search | Confirms that search by description returns matching report(s) | Pass | New |
 | Flagged Reports | Should return no records on search where none exist | Confirms that search with no matches returns no reports | Pass | New |
 
-# Manual Testing
+### Manual Testing
 
 We also continued to manually test the application during the development process, as issues were completed, and after deployment. We generated sample data and created a Rake task to populate the application with users of varying roles as well as different categories of reports submitted by different users, comments by admins and officials, and categories and subcategories. This allowed us to experience the application as a real-world user would, and note any issues with the GUI. Guided by our user stories for iteration 2 we tested each feature, logging in as the correct user role and performing tasks as necessary.
 
-### Test Account Credentials
+#### Test Account Credentials
 
 | Role | Username | Password |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ We also continued to manually test the application during the development proces
 | Official | official@email.com | password |
 | Admin | admin@email.com | password |
 
-## Functionality
+#### Functionality
 
 | Feature | Test Process | User Story # | Pass/Fail |
 | --- | --- | --- | --- |
