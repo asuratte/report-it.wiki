@@ -281,4 +281,17 @@ We also continued to manually test the application during the development proces
 [http://www.reportit.tech/](http://www.reportit.tech/)
 
 ## Iteration 3 Goal & User Stories
-Coming Soon
+
+Our goal for iteration 3 is to implement user stories 15-29. At the end of the iteration, the app's base functionality will be extended to include new features for admins, officials, and residents. Admins will be able to deactivate reports, as well as add, edit, and deactivate report categories and subcategories. Officials will be able to add information to reports for official use, flag reports for removal, and search for specific reports. Residents will be able to upload a photo to their report, deactivate a report they've submitted, search for reports, and choose to show or hide their identifying information to city officials. 
+
+| ID | User Story |
+| --- | --- |
+| 30 | As an admin, I want to generate a report of the submitted issues, total submitted by week/month and other KPIs for leadership.|
+| 31 | As an admin, I want to upload a new site logo file so that I can keep the site logo up to date without needing to host files externally.|
+| 32 | As an admin, I want to view a list of all reports a resident has submitted so I can moderate the site effectively.|
+| 33 | As an admin, I want to be able to restrict users from creating reports anonymously to prevent excessive spam.|
+| 34 | As a city official, view a list of all reports a resident has submitted so I can consider past reporting behavior when determining report severity.|
+| 35 | As a resident, I want to add complaints submitted by other residents to a list I can follow in my resident portal.|
+| 36 | As a resident, view information about the complaints I am following (date, description, optional location) and their status in the resident portal.|
+| 37 | As a resident, I want to confirm a complaint submitted by another user so that city officials are aware that multiple residents want an issue addressed.|
+| 38 | As a resident, I want to view the location of a report on a map when an address is provided.|
