@@ -1,3 +1,6 @@
+## Summary of Completed Items by User Story
+Coming Soon
+
 ## ReportIt Iteration 2 Test Report
 
 ### Unit Testing
@@ -256,3 +259,9 @@ We also continued to manually test the application during the development proces
 |  | Chrome Windows | Pass |
 |  | iPhone 13 Safari | Pass |
 |  | Google Pixel 6 Chrome | Pass |
+
+## Production URL
+[http://www.reportit.tech/](http://www.reportit.tech/)
+
+## Iteration 3 Goal & User Stories
+Coming Soon
