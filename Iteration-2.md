@@ -282,7 +282,7 @@ We also continued to manually test the application during the development proces
 
 ## Iteration 3 Goal & User Stories
 
-Our goal for iteration 3 is to implement user stories 30-39. At the end of the iteration, the app's base functionality will be extended to include new features for admins, officials, and residents. Admins will be able to generate reports with information about submitted issues, upload a site logo, and disable the submission of anonymous reports. Officials will be able to view reports submitted by an individual resident. Residents will be able to follow and confirm reports submitted by other residents and view a map with the location of the report. 
+Our goal for iteration 3 is to implement user stories 30-39. At the end of the iteration, the app's base functionality will be extended to include new features for admins, officials, and residents. Admins will be able to generate reports with information about submitted issues, upload a site logo, and disable the submission of anonymous reports. Officials will be able to view reports submitted by an individual resident. Residents will be able to follow and confirm reports submitted by other residents, view a map with the location of the report, and provide site feedback. 
 
 | ID | User Story |
 | --- | --- |
@@ -295,3 +295,4 @@ Our goal for iteration 3 is to implement user stories 30-39. At the end of the i
 | 36 | As a resident, view information about the complaints I am following (date, description, optional location) and their status in the resident portal.|
 | 37 | As a resident, I want to confirm a complaint submitted by another user so that city officials are aware that multiple residents want an issue addressed.|
 | 38 | As a resident, I want to view the location of a report on a map when an address is provided.|
+| 39 | As a resident, I want to be able to provide site feedback and suggest new features to improve the site.|
