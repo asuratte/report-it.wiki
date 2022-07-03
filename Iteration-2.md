@@ -286,7 +286,7 @@ Our goal for iteration 3 is to implement user stories 30-39. At the end of the i
 
 | ID | User Story |
 | --- | --- |
-| 30 | As an admin, I want to generate a report of the submitted issues, total submitted by week/month and other KPIs for leadership.|
+| 30 | As an admin, I want to generate reports of submitted issues, including the total submitted by week/month and other KPIs for leadership.|
 | 31 | As an admin, I want to upload a new site logo file so that I can keep the site logo up to date without needing to host files externally.|
 | 32 | As an admin, I want to view a list of all reports a resident has submitted so I can moderate the site effectively.|
 | 33 | As an admin, I want to be able to restrict users from creating reports anonymously to prevent excessive spam.|
