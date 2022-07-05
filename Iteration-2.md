@@ -286,13 +286,13 @@ Our goal for iteration 3 is to implement user stories 30-39. At the end of the i
 
 | ID | User Story |
 | --- | --- |
-| 30 | As an admin, I want to generate reports of submitted issues, including the total submitted by week/month and other KPIs for leadership.|
+| 30 | As an admin, I want to generate reports of submitted issues, including the total submitted by week/month and other KPIs so I can provide information to city leadership.|
 | 31 | As an admin, I want to upload a new site logo file so that I can keep the site logo up to date without needing to host files externally.|
 | 32 | As an admin, I want to view a list of all reports a resident has submitted so I can moderate the site effectively.|
 | 33 | As an admin, I want to be able to restrict users from creating reports anonymously to prevent excessive spam.|
 | 34 | As a city official, I want to view a list of all reports a resident has submitted so I can consider past reporting behavior when determining report severity.|
-| 35 | As a resident, I want to add complaints submitted by other residents to a list I can follow in my resident portal.|
-| 36 | As a resident, view information about the complaints I am following (date, description, optional location) and their status in the resident portal.|
-| 37 | As a resident, I want to confirm a complaint submitted by another user so that city officials are aware that multiple residents want an issue addressed.|
-| 38 | As a resident, I want to view the location of a report on a map when an address is provided.|
+| 35 | As a resident, I want to add reports submitted by other residents to a list so I can follow them in my resident portal.|
+| 36 | As a resident, view information about the reports I am following (date, description, optional location) and their status in the resident portal so I can stay informed on issues I care about.|
+| 37 | As a resident, I want to confirm a report submitted by another user so that city officials are aware that multiple residents want an issue addressed.|
+| 38 | As a resident, I want to view the location of a report on a map when an address is provided so I can better visualize the location being referenced.|
 | 39 | As a resident, I want to be able to provide site feedback and suggest new features to improve the site.|
