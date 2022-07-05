@@ -290,7 +290,7 @@ Our goal for iteration 3 is to implement user stories 30-39. At the end of the i
 | 31 | As an admin, I want to upload a new site logo file so that I can keep the site logo up to date without needing to host files externally.|
 | 32 | As an admin, I want to view a list of all reports a resident has submitted so I can moderate the site effectively.|
 | 33 | As an admin, I want to be able to restrict users from creating reports anonymously to prevent excessive spam.|
-| 34 | As a city official, view a list of all reports a resident has submitted so I can consider past reporting behavior when determining report severity.|
+| 34 | As a city official, I want to view a list of all reports a resident has submitted so I can consider past reporting behavior when determining report severity.|
 | 35 | As a resident, I want to add complaints submitted by other residents to a list I can follow in my resident portal.|
 | 36 | As a resident, view information about the complaints I am following (date, description, optional location) and their status in the resident portal.|
 | 37 | As a resident, I want to confirm a complaint submitted by another user so that city officials are aware that multiple residents want an issue addressed.|
