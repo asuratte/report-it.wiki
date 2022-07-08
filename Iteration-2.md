@@ -296,3 +296,8 @@ Our goal for iteration 3 is to implement user stories 30-39. At the end of the i
 | 37 | As a resident, I want to confirm a report submitted by another user so that city officials are aware that multiple residents want an issue addressed.|
 | 38 | As a resident, I want to view the location of a report on a map when an address is provided so I can better visualize the location being referenced.|
 | 39 | As a resident, I want to be able to provide site feedback and suggest new features to improve the site.|
+| 40 | As a resident, I want to be able to clear all of my report search history to see all reports again. |
+| 41 | As a resident, I want to be able to search all reports created by a date range. |
+| 42 | As an official, I want to be able to search all reports created by a date range on the dashboard. |
+| 43 | As an admin, I want to be able to search all flagged and deactivated reports created by a date range. |
+| 44 | As an admin, I want to be able to clear all search history to see all flagged and deactivated reports again. |
