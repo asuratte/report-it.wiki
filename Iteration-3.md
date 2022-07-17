@@ -1,10 +1,10 @@
-# ReportIt Iteration 3 Test Report
+## ReportIt Iteration 3 Test Report
 
-# Unit Testing
+### Unit Testing
 
 We continued using Rails’ built-in unit testing framework to automate model and controller tests. We added and updated test fixtures to provide example data for our test cases. Our model tests ensure that all custom methods and Active Record validations work as expected. Our controller tests ensure that users are routed properly depending on their login status and role, users have appropriate CRUD permissions based on their role, and CRUD operations on users, reports, settings, themes, categories, subcategories, feedback, and comments work as expected and allowed.
 
-## Model
+#### Model
 
 | Model | Test Case | Description | Pass/Fail | New/Updated for Iteration 3? |
 | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Setting | Setting should be created with valid image content type | Confirms that a setting is created with a valid image type. | Pass | New |
 | Setting | Setting should not be created with invalid image content type | Confirms that a setting is not created with an invalid image type. | Pass | New |
 
-## Controller
+#### Controller
 
 | Controller | Test Case | Description | Pass/Fail | New/Updated for Iteration 3? |
 | --- | --- | --- | --- | --- |
