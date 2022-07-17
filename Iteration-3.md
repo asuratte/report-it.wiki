@@ -2,7 +2,7 @@
 
 # Unit Testing
 
-We continued using Rails’ built-in unit testing framework to automate model and controller tests. We added and updated test fixtures to provide example data for our test cases. Our model tests ensure that all custom methods and Active Record validations work as expected. Our controller tests ensure that users are routed properly depending on their login status and role, users have appropriate CRUD permissions based on their role, and CRUD operations on users, reports, content, themes, categories, subcategories, and comments work as expected and allowed.
+We continued using Rails’ built-in unit testing framework to automate model and controller tests. We added and updated test fixtures to provide example data for our test cases. Our model tests ensure that all custom methods and Active Record validations work as expected. Our controller tests ensure that users are routed properly depending on their login status and role, users have appropriate CRUD permissions based on their role, and CRUD operations on users, reports, settings, themes, categories, subcategories, feedback, and comments work as expected and allowed.
 
 ## Model
 
