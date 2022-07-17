@@ -304,6 +304,18 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Reports By User | Admin and official user should not get reports-by-user if invalid user ID passed | Confirms that user is redirected if attempting to access Reports By User with invalid user ID passed | Pass | New |
 | Reports By User | Resident and unauthenticated users should not get reports-by-user | Confirms that Reports By User index is not accessible by residents and unauthenticated users | Pass | New |
 
+### Manual Testing
+
+We also continued to manually test the application during the development process, as issues were completed, and after deployment. We generated sample data and updated our Rake task to populate the application with sample data for all object types. This allowed us to experience the application as a real-world user would, and note any issues with the GUI. Guided by our user stories for iteration 3 we tested each feature, logging in as the correct user role and performing tasks as necessary.
+
+#### Test Account Credentials
+
+| Role | Username | Password |
+| --- | --- | --- |
+| Resident | resident@email.com | password |
+| Official | official@email.com | password |
+| Admin | admin@email.com | password |
+
 ## Production URL
 [http://www.reportit.tech/](http://www.reportit.tech/)
 
