@@ -1,3 +1,6 @@
+## Summary of Completed Items by User Story
+TBD
+
 ## ReportIt Iteration 3 Test Report
 
 ### Unit Testing
@@ -300,3 +303,12 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Reports By User | Admin and official users should get reports-by-user | Confirms that Reports By User index is accessible by admins and officials | Pass | New |
 | Reports By User | Admin and official user should not get reports-by-user if invalid user ID passed | Confirms that user is redirected if attempting to access Reports By User with invalid user ID passed | Pass | New |
 | Reports By User | Resident and unauthenticated users should not get reports-by-user | Confirms that Reports By User index is not accessible by residents and unauthenticated users | Pass | New |
+
+## Production URL
+[http://www.reportit.tech/](http://www.reportit.tech/)
+
+## Known Bugs for Existing Functionality
+There are no known bugs at this time.
+
+## Future User Stories
+TBD
