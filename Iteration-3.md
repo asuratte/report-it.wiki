@@ -316,6 +316,73 @@ We also continued to manually test the application during the development proces
 | Official | official@email.com | password |
 | Admin | admin@email.com | password |
 
+#### Functionality
+
+| Feature | Test Process | User Story # | Pass/Fail |
+| --- | --- | --- | --- |
+| View KPI data about site usage and performance for all time as admin | Log in as Admin and navigate to Admin > View KPI Dashboard or click on the KPI Dashboard tile on the homepage. Click the “View All Time” button. See the charts that are generated for various KPIs. | 30 | Pass |
+| View KPI data about site usage and performance for specific time period as admin | Log in as Admin and navigate to Admin > View KPI Dashboard or click on the KPI Dashboard tile on the homepage. Enter a valid start date and an end date within the current month. Click the “Choose Dates” button. See the charts that are generated for various KPIs between chosen dates.\Click the “Clear Selection” button. Note that the reports disappear leaving a clean KPI Dashboard for further exploration.\Go back up to the Start and End Date selector and choose a start date that is after the end date. Click “Choose Dates”. Note that an error message is displayed.\Click the “Choose Dates” button again. Note that the same error message appears. | 30 | Pass |
+| Upload new site logo as admin | Log in as Admin and navigate to Admin > Manage Settings. Click on the Edit button. Under Logo Image, click “Browse…” and select a logo of the correct image file type and size to upload. Click “Update Settings”. Note that the site logo has changed, and so has the logo shown in the settings page. | 31 | Pass |
+| Remove custom site logo and go back to the default logo as admin | Log in as Admin and navigate to Admin > Manage Settings. Click on the Edit button. Under Logo Image, click “Remove Image”. Click “Update Settings” button. Note that the logo has reverted to the default.  | 31 | Pass |
+| View list of all reports a resident has submitted as admin | Log in as Admin and navigate to Admin > Manage Users. Click “View Reports by User” for the first user in the list. See a list of reports they’ve submitted.\Navigate to the Officials Dashboard. Click on the name of a report. Scroll down to Reported By and click the username. On the user’s page, click View Reports by username. See a list of reports they’ve submitted. | 32 | Pass |
+| Disable the anonymous reporting feature sitewide as admin | Log in as Admin and navigate to Admin > Manage Settings. Click Edit and toggle the “Allow Anonymous Report Submission” switch off. “Click Update Settings”. Log out and log back in as a Resident. Navigate to the Resident Dashboard. Choose a category and subcategory. Note on the “Create a New Report” page that the option to “Hide my identifying information” is gone. | 33 | Pass |
+| Enable the anonymous reporting feature sitewide as admin | Log in as Admin and navigate to Admin > Manage Settings. Click Edit and toggle the “Allow Anonymous Report Submission” switch on (provided it is already off). “Click Update Settings”. Log out and log back in as a Resident. Navigate to the Resident Dashboard. Choose a category and subcategory. Note on the “Create a New Report” page that the option to “Hide my identifying information” is present. | 33 | Pass |
+| View list of all reports a resident has submitted as official | Log in as Admin and navigate to Users in the top navigation bar. Click “View Reports by User” for the first user in the list. See a list of reports they’ve submitted.\Navigate to the Officials Dashboard. Click on the name of a report. Scroll down to Reported By and click the username. On the user’s page, click View Reports by username. See a list of reports they’ve submitted. | 34 | Pass |
+| Add reports submitted by others to a list of followed reports as resident | Log in as Resident and navigate to Reports in the top navigation bar. Click on the name of a report that has not been resolved yet. Click the “Follow” button. Note that the complaint now shows on the Followed Reports dashboard. | 35 | Pass |
+| View information about reports I am following as a resident | While still on the Followed Reports dashboard from the last test, note that the reported date, description, and zip code appear in the list. Click on the name of a followed report and note that the full report information is viewable. Note the option to Unfollow at the bottom of the report page. | 36 | Pass |
+| View information about reports I am following as a resident | While still on a Report page for a followed report from the last test, click on the Unfollow button. Note that the report no longer shows in the list of Followed Reports. | 36 | Pass |
+| Confirm a report submitted by another user as a resident | Log in as a resident and navigate to Reports in the top navigation bar. Click on the name of a report that has not been resolved yet. Note the number of confirmations the report has. Click the “Confirm” button to indicate to city officials that you have also noticed this issue. Note the message “Report was successfully confirmed.” Note that the number of confirmations has increased by 1. | 37 | Pass |
+| View location of a report on a map as a resident | Log in as Resident and navigate to Reports in the top navigation bar. Click on the first report. If it has a full address (including street), note that an image of a map appears. If it does not have a full address, click “Back” and repeat the process until you see a map image. | 38 | Pass |
+| Submit site feedback as a resident | Log in as Resident and navigate to Feedback in the top navigation bar. Select the category “Compliment” and enter a comment. Click “Submit”. Note the message “Feedback was successfully created.” and the thank you message below that. | 39 | Pass |
+| View site feedback as an admin or official | Log in as an Admin and navigate to Feedback Dashboard in the top navigation bar. See list of submitted feedback. Log out and repeat process as Official. | 39 | Pass |
+| Edit site feedback as an admin or official | Log in as an Admin and navigate to Feedback Dashboard in the top navigation bar. Click on the name of the feedback you would like to edit. Click “Edit”. Make desired updates and click Submit. Note the message “Feedback was successfully updated.” and see the changes reflected. Log out and repeat process as Official. | 39 | Pass |
+| Flag site feedback as an admin or official | Log in as an Admin and navigate to Feedback Dashboard in the top navigation bar. Click on the name of the feedback you would like to edit. Click “Edit”. Change Status to Flagged and click “Submit”. Note that the status now shows as Flagged. Log out and repeat process as Official. | 39 | Pass |
+| View a list of flagged feedback as an admin | Log in as Admin and navigate to Admin > View Flagged Feedback. Note the list of flagged feedback. | 39 | Pass |
+| Deactivate site feedback as an admin | Log in as Admin and navigate to Admin > View Flagged Feedback. Click on the name of the feedback you’d like to deactivate and click “Edit”. Change the active status to Spam and click “Submit”. Navigate to Admin > View Flagged Feedback and note that the deactivated report is no longer there.  | 39 | Pass |
+| View a list of deactivated feedback as an admin | Continuing where you left off with the last test, navigate to Admin > View Deactivated Feedback. Note that the report you just deactivated is present. Navigate to the Feedback Dashboard and note that the deactivated feedback does not show there. | 39 | Pass |
+| Clear report search history to view all reports as a resident | Log in as Resident and navigate to Reports in the top navigation bar. Enter “16” in the search bar and click “Search Attribute” to search by incident number. Note the filtered list returned. Click “Clear”. Note that the previous search result is cleared and the full list shows again. | 40 | Pass |
+| Search reports created by date range as a resident | Log in as Resident and navigate to Reports in the top navigation bar. Change the “Search by” option from Attribute to Dates. Select a valid start and end date for the current month and click “Search Dates”. Note that the results returned are in range.\Select invalid dates and click Search Dates. Note the error message. | 41 | Pass |
+| Search reports created by date range on the Officials dashboard as an official | Log in as Official and navigate to the Officials Dashboard in the top navigation menu. Change the “Search by” option from Attribute to Dates. Select a valid start and end date for the current month and click “Search Dates”. Note that the results returned are in range.\Select invalid dates and click Search Dates. Note the error message. |  42 | Pass |
+| Search all deactivated reports created by date range as an admin | Log in as Admin and navigate to Admin > View Deactivated Reports.  Change the “Search by” option from Attribute to Dates. Select a valid start and end date for the current month and click “Search Dates”. Note that the results returned are in range.\Select invalid dates and click Search Dates. Note the error message. | 43 | Pass |
+| Search all flagged reports created by date range as an admin | Log in as Admin and navigate to Admin > View Flagged Reports.  Change the “Search by” option from Attribute to Dates. Select a valid start and end date for the current month and click “Search Dates”. Note that the results returned are in range.\Select invalid dates and click Search Dates. Note the error message. | 43 | Pass |
+| Clear report search history to view all deactivated reports as an admin | Log in as Admin and navigate to Admin > View Deactivated Reports. Enter the Incident Number of one of the deactivated reports in the search bar and click Search Attribute. Note the filtered list that results. Click Clear. Note that the filtered list is cleared and the full list appears again. | 44 | Pass |
+| Clear report search history to view all flagged reports as an admin | Log in as Admin and navigate to Admin > View Flagged Reports. Enter the Incident Number of one of the flagged reports in the search bar and click Search Attribute. Note the filtered list that results. Click Clear. Note that the filtered list is cleared and the full list appears again. | 44 | Pass |
+
+#### Responsiveness and Browser/Device Support
+
+| Page Type | Device | Pass/Fail |
+| --- | --- | --- |
+| Home | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari |  |
+|  | Google Pixel 6 Chrome |  |
+| Reports Table with Search | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari |  |
+|  | Google Pixel 6 Chrome |  |
+| Form | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari |  |
+|  | Google Pixel 6 Chrome |  |
+| Search Results | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari |  |
+|  | Google Pixel 6 Chrome |  |
+| Single Report with Photo | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari |  |
+|  | Google Pixel 6 Chrome |  |
+| KPI Dashboard | Firefox Mac | Pass |
+|  | Edge Windows | Pass |
+|  | Chrome Windows | Pass |
+|  | iPhone 13 Safari |  |
+|  | Google Pixel 6 Chrome |  |
+
 ## Production URL
 [http://www.reportit.tech/](http://www.reportit.tech/)
 
