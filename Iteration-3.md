@@ -90,6 +90,24 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Subcategory | Should not create subcategory if name is empty | Confirms that a subcategory is not created if the name is not present | Pass |  |
 | Setting | Setting should be created with valid image content type | Confirms that a setting is created with a valid image type. | Pass | New |
 | Setting | Setting should not be created with invalid image content type | Confirms that a setting is not created with an invalid image type. | Pass | New |
+| Comment | Comment attributes cannot be empty | Confirms that a comment can’t be created iff required attributes are empty | Pass | New |
+| Comment | Comment should not create if over 200 | Confirms that a comment cannot be created if it is too long | Pass | New |
+| Feedback | Feedback attributes cannot be empty | Confirms that feedback cannot be created if required attributes are empty | Pass | New |
+| Feedback | Feedback should not create if feedback comment over 200 | Confirms that feedback cannot be created if the comment is too long | Pass | New |
+| Feedback | Feedback should be created if required fields present | Confirms that feedback can be created if required fields are present | Pass | New |
+| Feedback | Should return true if feedback_1 is_active? | Confirms that is_active? method returns true for an active feedback | Pass | New |
+| Feedback | Should return false for feedback_5 with active_status 'spam' is_active? | Confirms that is_active? method returns false for an inactive (spam) feedback | Pass | New |
+| Feedback | Should return false for feedback_6 with active_status 'abuse' is_active? | Confirms that is_active? method returns false for an inactive (abuse) feedback | Pass | New |
+| Feedback | Search returns a single feedback | Confirms that a search with one match returns a single feedback | Pass | New |
+| Feedback | Search returns multiple feedbacks | Confirms that a search with two matches returns 2 feedback items | Pass | New |
+| Feedback | Search returns no feedback | Confirms that a search with no matches returns no results | Pass | New |
+| Feedback | Search returns all feedbacks if no search parameters specified | Confirms that the full list of feedback is returned if no search parameters are provided | Pass | New |
+| Feedback | Search finds feedbacks by number | Confirms that a search by feedback ID number returns a single matching feedback | Pass | New |
+| Feedback | Search finds no feedbacks for invalid numbers | Confirms that a search by feedback ID number with an invalid number returns no results | Pass | New |
+| Feedback | Search finds feedbacks by username | Confirms that search by username returns feedback by that user | Pass | New |
+| Feedback | Search finds feedbacks by category | Confirms that search by category returns feedback in that category | Pass | New |
+| Feedback | Search finds feedbacks by comment | Confirms that search by comment text returns feedback in that category | Pass | New |
+| Feedback | Search finds feedbacks by status | Confirms that search by status returns feedback with that status | Pass | New |
 
 #### Controller
 
