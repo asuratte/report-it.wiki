@@ -1,6 +1,7 @@
 ## Summary of Completed Items by User Story
 
 | User Story | Summary |
+| --- | --- |
 | As an admin, I want to generate reports of submitted issues, including the total submitted by week/month and other KPIs so I can provide information to city leadership. | The admin (role = 2 on user profile) has access to ""View KPI Dashboard"" in the navigation bar of the application. Admins can search and clear reports for all time or by a date range to see graphs and totals for:
 - Total Number of Reports Submitted
 - Number of Reports By Status
