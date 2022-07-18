@@ -52,6 +52,12 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | User | Should confirm a report | Asserts that a user’s confirmation count goes up by one after confirming a report.  | Pass | New |
 | User | Should not confirm a report if user has already confirmed that report | Asserts that a user’s confirmation count does not go up after confirming a report that they have already confirmed. | Pass | New |
 | User | Should not confirm a report if user created that report | Asserts that a user’s confirmation count does not go up after confirming a report that they submitted. | Pass | New |
+| User | Search returns a single user | Asserts that a search by username returns a single user | Pass | New |
+| User | Search returns multiple users | Asserts that a search by last name where more than one user with that name exists returns more than one user | Pass | New |
+| User | Search returns no user | Asserts that a search by a username that does not exist does not return any users | Pass | New |
+| User | Search returns all users if no search parameters specified | Asserts that a search with no parameters returns all users | Pass | New |
+| User | Search finds users by username | Asserts that a specific user is returned when searched for by username | Pass | New |
+| User | search finds users by first name | Asserts that a specific user is returned when se |  |  |
 | Report | Report attributes cannot be empty | Confirms that a new report cannot be created without required attributes present | Pass |  |
 | Report | Report should not be created if attributes are over maximum characters allowed | Confirms that a new report cannot be created if fields with maximum length validation requirements are invalid | Pass |  |
 | Report | Report should not be created if zip has invalid format | Confirms that a new report cannot be created if zip code field validation requirements are not met | Pass |  |
@@ -127,6 +133,10 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Users | Should update user | Confirms that a user is updated and the current user is redirected to the updated user’s show page | Pass |  |
 | Users | Should populate deactivated_at date when user is deactivated | Confirms that a deactivated_at date is set when a user is updated with an active_status other than “active” | Pass | New |
 | Users | Should show nil for deactivated_at when user is active | Confirms that deactivated_at is set to nil when a user is updated with an active_status of “active” | Pass | New |
+| Users | Should return record on username search | Confirms that a search for username returns a record if there is a match | Pass | New |
+| Users | Should return record on name search | Confirms that a search for name returns a record if there is a match | Pass | New |
+| Users | Should return no records on search where none exist | Confirms that a search with no matches does not return any records | Pass | New |
+| Users | Should show all users on 'clear' button click | Confirms that the Clear button clears the previous search and shows all records | Pass | New |
 | Resident | Should get index | Confirms that a resident user can get the resident dashboard page | Pass |  |
 | Official | Official should see status on edit of report | Confirms that an official can see status when editing a report | Pass |  |
 | Official | Official should see severity on edit of report | Confirms that an official can see severity when editing a report | Pass |  |
@@ -284,7 +294,7 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | KPI Dashboard | Should return 3 reports for deactivated_reports instance variable when viewing 'all time' KPI data | Confirms that the expected amount of reports show for deactivated_reports when viewing “All Time” data | Pass | New |
 | KPI Dashboard | Should return 3 reports for deactivated_reports instance variable when viewing current date KPI data | Confirms that the expected amount of reports show for deactivated_reports when viewing data for current date | Pass | New |
 | KPI Dashboard | Should return 2 resident users for new_users instance variable when viewing 'all time' KPI data | Confirms that the expected amount of users show for new_users when viewing “All Time” data | Pass | New |
-| KPI Dashboard | Should return 2 resident users for new_users instance variable when viewing current date KPI data | Confirms that the expected amount of users show for new_users when viewing data for current date | Pass | New |
+| KPI Dashboard | Should return 3 resident users for new_users instance variable when viewing current date KPI data | Confirms that the expected amount of users show for new_users when viewing data for current date | Pass | New |
 | KPI Dashboard | Should return 1 resident user for deactivated_users instance variable when viewing 'all time' KPI data | Confirms that the expected amount of users show for deactivated_users when viewing “All Time” data | Pass | New |
 | KPI Dashboard | Should return 1 resident user for deactivated_users instance variable when viewing current date KPI data | Confirms that the expected amount of users show for deactivated_users when viewing data for current date | Pass | New |
 | Feedbacks | Should not show feedback if not logged in | Confirms that specific feedback page is not accessible when not logged in | Pass | New |
