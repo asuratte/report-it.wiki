@@ -2,15 +2,15 @@
 
 | User Story | Summary |
 | --- | --- |
-| As an admin, I want to generate reports of submitted issues, including the total submitted by week/month and other KPIs so I can provide information to city leadership. | The admin (role = 2 on user profile) has access to ""View KPI Dashboard"" in the navigation bar of the application. Admins can search and clear reports for all time or by a date range to see graphs and totals for:
-- Total Number of Reports Submitted
-- Number of Reports By Status
-- Number of Reports By Severity
-- Number of Reports By Category
-- Number of Reports By Zip Code
-- Number of Deactivated Reports
-- Number of Resident Account Signups
-- Number of Deactivated Resident Accounts |
+| As an admin, I want to generate reports of submitted issues, including the total submitted by week/month and other KPIs so I can provide information to city leadership. | The admin (role = 2 on user profile) has access to "View KPI Dashboard" in the navigation bar of the application. Admins can search and clear reports for all time or by a date range to see graphs and totals for:
+* Total Number of Reports Submitted
+* Number of Reports By Status
+* Number of Reports By Severity
+* Number of Reports By Category
+* Number of Reports By Zip Code
+* Number of Deactivated Reports
+* Number of Resident Account Signups
+* Number of Deactivated Resident Accounts |
 | As an admin, I want to upload a new site logo file so that I can keep the site logo up to date without needing to host files externally. | The admin has access to "Manage Settings" in the navigation bar of the application. Admins can upload a new logo image to replace the current default logo, and there is a note that images with dimensions of 400px wide by 150px high will work best. If the admin wants to return back to the default logo, there is an option to "Remove Image". This action will restore the logo to the default ReportIt logo. |
 | As an admin, I want to view a list of all reports a resident has submitted so I can moderate the site effectively. | The admin has access to "Manage Users" in the navigation bar of the application. On this page, the admin can locate the user and click on "View Reports by User" to see a list of all reports submitted by the user.  |
 | As an admin, I want to be able to restrict users from creating reports anonymously to prevent excessive spam. | The admin has access to "Manage Settings" in the navigation bar. Once they click on "Edit", they will see a toggle that allows them to enable or disable anonymous report submission. There is also a note cautioning the admin that, when enabled, reports submitted anonymously cannot be traced back to the user who posted them. |
