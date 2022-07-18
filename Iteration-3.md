@@ -57,7 +57,9 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | User | Search returns no user | Asserts that a search by a username that does not exist does not return any users | Pass | New |
 | User | Search returns all users if no search parameters specified | Asserts that a search with no parameters returns all users | Pass | New |
 | User | Search finds users by username | Asserts that a specific user is returned when searched for by username | Pass | New |
-| User | search finds users by first name | Asserts that a specific user is returned when se |  |  |
+| User | Search finds users by first name | Asserts that a specific user is returned when searched by first name | Pass | New |
+| User | Search finds users by last name | Asserts that a specific user is returned when searched by last name | Pass | New |
+| User | Search finds users by first and last name | Asserts that a specific user is returned when searched by first and last name | Pass | New |
 | Report | Report attributes cannot be empty | Confirms that a new report cannot be created without required attributes present | Pass |  |
 | Report | Report should not be created if attributes are over maximum characters allowed | Confirms that a new report cannot be created if fields with maximum length validation requirements are invalid | Pass |  |
 | Report | Report should not be created if zip has invalid format | Confirms that a new report cannot be created if zip code field validation requirements are not met | Pass |  |
