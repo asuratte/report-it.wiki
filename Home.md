@@ -37,5 +37,8 @@ Our goal for iteration 1 is to implement user stories 1-14. At the end of the it
 ## Iteration 2 Deliverables
 [[View Iteration 2 Deliverables|Iteration 2]]
 
+## Iteration 3 Deliverables
+[[View Iteration 3 Deliverables|Iteration 3]]
+
 ## Product Backlog
 [[View Product Backlog|Product Backlog]]
