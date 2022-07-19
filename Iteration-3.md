@@ -144,10 +144,10 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Official | Official should see severity on edit of report | Confirms that an official can see severity when editing a report | Pass |  |
 | Official | Admin should see status on edit of report | Confirms that an admin can see status when editing a report | Pass |  |
 | Official | Admin should see severity on edit of report | Confirms that an admin can see severity when editing a report | Pass |  |
-| Official | Resident should not see incident number on report show | Confirms that a resident does not see incident number on report Show page | Pass |  |
+| Official | Resident and unauthenticated users should see incident number on report show | Confirms that a resident and authenticated user can see incident number on report Show page | Pass | Updated |
 | Official | Official should see incident number on report show | Confirms that an official does see incident number on report Show page | Pass |  |
 | Official | Admin should see incident number on report show | Confirms that an admin does see incident number on report Show page | Pass |  |
-| Official | Resident should not see incident number on report edit | Confirms that a resident does not see incident number on report Edit page | Pass |  |
+| Official | Resident should see incident number on report edit | Confirms that a resident can see incident number on report Edit page | Pass | Updated |
 | Official | Official should see incident number on report edit | Confirms that an official does see incident number on report Edit page | Pass |  |
 | Official | Admin should see incident number on report edit | Confirms that an admin does see incident number on report Edit page | Pass |  |
 | Official | Should return record on incident search | Confirms that a report is returned when searching by incident number  | Pass |  |
