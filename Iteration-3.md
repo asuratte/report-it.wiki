@@ -407,33 +407,33 @@ We also continued to manually test the application during the development proces
 | Home | Firefox Mac | Pass |
 |  | Edge Windows | Pass |
 |  | Chrome Windows | Pass |
-|  | iPhone 13 Safari |  |
-|  | Google Pixel 6 Chrome |  |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
 | Reports Table with Search | Firefox Mac | Pass |
 |  | Edge Windows | Pass |
 |  | Chrome Windows | Pass |
-|  | iPhone 13 Safari |  |
-|  | Google Pixel 6 Chrome |  |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
 | Form | Firefox Mac | Pass |
 |  | Edge Windows | Pass |
 |  | Chrome Windows | Pass |
-|  | iPhone 13 Safari |  |
-|  | Google Pixel 6 Chrome |  |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
 | Search Results | Firefox Mac | Pass |
 |  | Edge Windows | Pass |
 |  | Chrome Windows | Pass |
-|  | iPhone 13 Safari |  |
-|  | Google Pixel 6 Chrome |  |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
 | Single Report with Photo | Firefox Mac | Pass |
 |  | Edge Windows | Pass |
 |  | Chrome Windows | Pass |
-|  | iPhone 13 Safari |  |
-|  | Google Pixel 6 Chrome |  |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
 | KPI Dashboard | Firefox Mac | Pass |
 |  | Edge Windows | Pass |
 |  | Chrome Windows | Pass |
-|  | iPhone 13 Safari |  |
-|  | Google Pixel 6 Chrome |  |
+|  | iPhone 13 Safari | Pass |
+|  | Google Pixel 6 Chrome | Pass |
 
 ## Production URL
 [http://www.reportit.tech/](http://www.reportit.tech/)
