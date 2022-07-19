@@ -1,5 +1,5 @@
 | ID | User Story |
 | --- | --- |
-| 45 | As a resident, I want to post report to social media for traction.|
+| 45 | As an admin, I want to post informational articles for residents to view so that they can stay informed of any relevant issues. |
 
 [[View Wiki Home|Home]]
