@@ -219,6 +219,8 @@ We continued using Rails’ built-in unit testing framework to automate model an
 | Settings | Should update setting | Confirms that setting can be updated by an admin user | Pass | Updated |
 | Settings | Should attach image to setting | Confirms that an image can be attached to a setting | Pass | New |
 | Settings | Should delete image from setting | Confirms that an image can be deleted from a setting | Pass | New |
+| Settings | Should not show 'Allow Anonymous Report Submission' option to Resident after setting allow_anonymous_reports to false | Confirms that setting allow_anonymous_reports to false in Settings hides the option for residents to submit anonymously | Pass | New |
+| Settings | Should show 'Allow Anonymous Report Submission' option to Resident after setting allow_anonymous_reports to true | Confirms that setting allow_anonymous_reports to true in Settings shows the option for residents to submit anonymously | Pass | New |
 | Categories | Should get index if admin | Confirms that the categories index is accessible by admin | Pass |  |
 | Categories | Should not get index if official, resident, or unauthenticated | Confirms that the categories index is not accessible by resident, official, or unauthenticated user | Pass |  |
 | Categories | Should get new if admin | Confirms that the categories new page is accessible by admin | Pass |  |
